@@ -21,9 +21,7 @@ cli-inventory-tracker/
 
 ## Setup
 
-```cmd
-python -m venv venv
-venv\Scripts\activate.bat
+```
 pip install -r requirements.txt
 ```
 
